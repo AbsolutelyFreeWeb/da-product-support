@@ -23,5 +23,6 @@
             },
             "internalConsoleOptions": "neverOpen"
         }
-    ]
+    ],
+    "trace": true
 }
